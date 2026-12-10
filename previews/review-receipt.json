@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.015080000273883343,
+      0.027860000729560852,
+      0.051169998943805695
+    ],
+    "bounds_min": [
+      -0.015080000273883343,
+      0.0,
+      -0.0147299999371171
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.10956273227930069,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.013930000364780426,
+      0.018219999969005585
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 1,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.10956273227930069,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 13320,
+    "vertex_count": 6734,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 199168,
+    "path": "\\\\?\\C:\\github\\eco-intent\\litoria-peronii\\dist\\litoria-peronii.10d",
+    "sha256": "929440cf5f8d31536a4d89587f150d0e6a1b1afb3860c7aad69d645b90b0095a"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 183828,
+      "camera_distance_applied": 0.10956273227930069,
+      "camera_distance_requested": 0.10956273227930069,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.013930000364780426,
+        0.018219999969005585
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "67a7e4c25888f1d65a59b862436e0c936198ddb4cb14bee83db5281d06f69374",
+      "width": 2048
+    },
+    {
+      "bytes": 223002,
+      "camera_distance_applied": 0.10956273227930069,
+      "camera_distance_requested": 0.10956273227930069,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.013930000364780426,
+        0.018219999969005585
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "f02cd17fa38f170679c82b4dd10dcd977f3f158f5d7f9bb674b6ea9e725ec090",
+      "width": 2048
+    },
+    {
+      "bytes": 172839,
+      "camera_distance_applied": 0.10956273227930069,
+      "camera_distance_requested": 0.10956273227930069,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.013930000364780426,
+        0.018219999969005585
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "51efeb4fbaf8a2a28f6853c07f22355f1163b4b42773c7089a7a2773d38c4396",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "litoria-peronii",
+  "inspected_by_generator": false
+}
