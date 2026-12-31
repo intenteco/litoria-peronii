@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 199168,
-    "path": "\\\\?\\C:\\github\\eco-intent\\litoria-peronii\\dist\\litoria-peronii.10d",
+    "path": "\\/?/<workspace>/eco-intent/litoria-peronii/dist/litoria-peronii.10d",
     "sha256": "929440cf5f8d31536a4d89587f150d0e6a1b1afb3860c7aad69d645b90b0095a"
   },
   "textures": {
