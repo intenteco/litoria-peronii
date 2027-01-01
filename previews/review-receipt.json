@@ -19,7 +19,7 @@
       0.013930000364780426,
       0.018219999969005585
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 13320,
     "vertex_count": 6734,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 199168,
-    "path": "\\/?/<workspace>/eco-intent/litoria-peronii/dist/litoria-peronii.10d",
-    "sha256": "929440cf5f8d31536a4d89587f150d0e6a1b1afb3860c7aad69d645b90b0095a"
+    "bytes": 1960768,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\litoria-peronii\\subd\\export\\litoria-peronii-pbr.10d",
+    "sha256": "ddd68eb36294c78685a7436b9e99a1c8857a200925ffdfde3b3083bcfaf3b76f"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 183828,
+      "bytes": 4961298,
       "camera_distance_applied": 0.10956273227930069,
       "camera_distance_requested": 0.10956273227930069,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "67a7e4c25888f1d65a59b862436e0c936198ddb4cb14bee83db5281d06f69374",
+      "sha256": "97fb6d2a3deed0478108ed512d9bb12efc6be4829c8bd0a3b5264fb36973a6d7",
       "width": 2048
     },
     {
-      "bytes": 223002,
+      "bytes": 4889580,
       "camera_distance_applied": 0.10956273227930069,
       "camera_distance_requested": 0.10956273227930069,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "f02cd17fa38f170679c82b4dd10dcd977f3f158f5d7f9bb674b6ea9e725ec090",
+      "sha256": "c4de7ff47dff53a94463ed23dbafdb6df58a3bdad7039613806d0f3a47caa486",
       "width": 2048
     },
     {
-      "bytes": 172839,
+      "bytes": 4864604,
       "camera_distance_applied": 0.10956273227930069,
       "camera_distance_requested": 0.10956273227930069,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "51efeb4fbaf8a2a28f6853c07f22355f1163b4b42773c7089a7a2773d38c4396",
+      "sha256": "72ba5ed7b52323d80bf422e28c501757281e029967d1c6681ee9e6f9d6d0f39b",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-24",
-  "slug": "litoria-peronii",
-  "inspected_by_generator": false
+  ]
 }
