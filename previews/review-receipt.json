@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1964928,
-    "path": "\\\\?\\C:\\github\\eco-intent\\litoria-peronii\\dist\\litoria-peronii-pbr.10d",
+    "path": "litoria-peronii/dist/litoria-peronii-pbr.10d",
     "sha256": "161a80e4977aa7353232d3e0f9fbac80f76225930710eb902c50d7d8073b8d78"
   },
   "textures": {
     "asset_key": "outputs/litoria-peronii-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\litoria-peronii\\dist\\litoria-peronii.hmc",
+    "hmc_path": "litoria-peronii/dist/litoria-peronii.hmc",
     "hmc_sha256": "e9f6791239671364effa86488151f1ea5acc4baf7ef4f9e76d338255bb8c9492",
     "requested": 0,
     "resident": 0
